@@ -11,6 +11,9 @@ public:
     void drawIcon(float scale);
     void drawIconImg();
     bool getTheme() { return bruceConfig.theme.others; }
+
+private:
+    void runDuckyEditor();
 };
 
 #endif

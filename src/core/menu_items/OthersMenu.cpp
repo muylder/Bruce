@@ -3,6 +3,7 @@
 #include "core/utils.h"
 #include "modules/badusb_ble/ducky_typer.h"
 #include "modules/bjs_interpreter/interpreter.h"
+#include "modules/common/ducky_editor.h"
 #include "modules/others/clicker.h"
 #include "modules/others/ibutton.h"
 #include "modules/others/mic.h"
@@ -21,6 +22,7 @@ void OthersMenu::optionsMenu() {
 #endif
         {"BadUSB",       [=]() { ducky_setup(hid_usb, false); }   },
         {"USB Keyboard", [=]() { ducky_keyboard(hid_usb, false); }},
+        {"Ducky Editor", [=]() { startDuckyEditor(); }            },
 #ifdef USB_as_HID
         {"Clicker",      clicker_setup                            },
 #endif
